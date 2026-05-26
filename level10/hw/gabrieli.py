@@ -1,0 +1,1 @@
+#tupi gamoikeneba ro ragc sevinakot da agar savsalot

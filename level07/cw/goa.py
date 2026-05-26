@@ -1,0 +1,1 @@
+#TEGI ARIS roca mas aqvs gamsxneli da damxuravi tegi

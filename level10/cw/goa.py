@@ -1,0 +1,1 @@
+#tupi gamoikeneba roca ragacis senakva gvinda da agar sevcvalot
